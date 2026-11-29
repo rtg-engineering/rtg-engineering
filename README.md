@@ -60,13 +60,24 @@ Our public repositories showcase selected components of a broader engineering pl
 
 ## Public Projects
 
-### SDR-Shark
+### [SDR-Shark](https://github.com/rtg-engineering/sdr-shark)
 
 Software-defined radio analysis and visualization platform for spectrum exploration, RF event generation, signal-processing experimentation, and integration with broader sensing workflows.
 
-### RF Sentinel
+### [RF Sentinel](https://github.com/rtg-engineering/rf-sentinel)
 
-Passive multi-protocol RF sensing platform focused on normalized observations, entity tracking, signal history, topology, Pattern-of-Life analytics, and integration with shared operator workflows.
+Passive multi-protocol RF sensing platform focused on normalized observations, entity tracking, signal history, topology, Pattern-of-Life analytics, and integration with shared operator workflows. The public repository is a hardware-free demonstration; live collection, the SDK and production use are licensed. [Product page](https://rtgspectrum.com/rf-sentinel/) · [Editions](https://rtgspectrum.com/rf-sentinel/#evaluation)
+
+## Commercial Products and Services
+
+| | |
+|---|---|
+| [RF Sentinel](https://rtgspectrum.com/rf-sentinel/) | Licensed passive RF monitoring with evidence-backed investigations |
+| [RF Sentinel SDK](https://rtgspectrum.com/rf-sentinel/sdk/) | Read-only API clients for C, C++, Python and Rust, by evaluation agreement |
+| [RF Sentinel Command](https://rtgspectrum.com/rf-sentinel/#command) | Coordinated monitoring across sensor stations (commercial development) |
+| [Secure boot for embedded Linux](https://www.rtgllc.io/secure-boot-embedded-linux/) | Chain of trust from fused keys to signed OTA updates |
+| [A/B updates with rollback](https://www.rtgllc.io/ab-updates-embedded-linux/) | Dual-slot embedded Linux updates that recover on their own |
+| [Embedded Linux engineering](https://www.rtgllc.io/embedded-linux-engineering/) | BSPs, bring-up, device integration and production transition |
 
 ## Broader Platform
 
@@ -120,10 +131,8 @@ The underlying platform can support work across:
 
 ## Learn More
 
-**RTG Spectrum**
-https://rtgspectrum.com/
+**RTG Spectrum** (RF products): https://rtgspectrum.com/ · [contact](https://rtgspectrum.com/contact/?source=github-org)
 
-**RTG LLC**
-https://rtgllc.io/
+**RTG LLC** (engineering services): https://www.rtgllc.io/ · [contact](https://www.rtgllc.io/contact/?source=github-org)
 
 Public repositories are intended to demonstrate selected technical capabilities. Additional customer-specific, prototype, and commercial development may be maintained privately.
